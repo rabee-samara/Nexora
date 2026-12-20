@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560">
+<defs>
+<linearGradient id="blob" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D6E4FF"/><stop offset="1" stop-color="#F4F8FF"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A74FF"/><stop offset="1" stop-color="#0043FE"/></linearGradient>
+<linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3EAF8"/><stop offset="1" stop-color="#B9C7E4"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#102A56" flood-opacity=".22"/></filter>
+</defs>
+<path d="M150 50C290-20 520 10 620 130c95 115 70 285-55 365C440 575 230 560 110 455 0 355-10 120 150 50Z" fill="url(#blob)"/>
+<circle cx="640" cy="90" r="10" fill="#0043FE" opacity=".25"/><circle cx="60" cy="260" r="7" fill="#0043FE" opacity=".3"/><circle cx="680" cy="330" r="6" fill="#FFB020" opacity=".7"/>
+<!-- لابتوب -->
+<g transform="translate(250 110)" filter="url(#sh)">
+<rect width="400" height="250" rx="20" fill="#102A56"/>
+<rect x="12" y="12" width="376" height="226" rx="12" fill="#F7FAFF"/>
+<rect x="12" y="12" width="376" height="30" rx="12" fill="#fff"/>
+<circle cx="36" cy="27" r="5" fill="#FF6B6B"/><circle cx="54" cy="27" r="5" fill="#FFC145"/><circle cx="72" cy="27" r="5" fill="#35D07F"/>
+<rect x="240" y="21" width="130" height="12" rx="6" fill="#E6F0FF"/>
+<!-- النص (يمين) -->
+<rect x="250" y="66" width="120" height="14" rx="7" fill="#102A56"/>
+<rect x="290" y="88" width="80" height="14" rx="7" fill="#0043FE"/>
+<rect x="270" y="116" width="100" height="7" rx="3.5" fill="#B7C5E2"/><rect x="290" y="130" width="80" height="7" rx="3.5" fill="#B7C5E2"/>
+<rect x="302" y="152" width="68" height="24" rx="12" fill="#0043FE"/>
+<!-- فيديو (يسار) -->
+<rect x="32" y="62" width="190" height="120" rx="12" fill="url(#brand)"/>
+<circle cx="127" cy="122" r="24" fill="#fff"/><path d="M120 110v24l20-12z" fill="#0043FE"/>
+<rect x="32" y="192" width="190" height="6" rx="3" fill="#D5E1FA"/><rect x="32" y="192" width="120" height="6" rx="3" fill="#0043FE"/>
+<rect x="32" y="206" width="60" height="9" rx="4.5" fill="#B7C5E2"/>
+</g>
+<path d="M232 360H668L650 392Q645 400 635 400H265Q255 400 250 392Z" fill="url(#base)"/>
+<rect x="400" y="360" width="100" height="9" rx="4.5" fill="#A9B9DA"/>
+<!-- كتب + قبعة تخرج -->
+<g filter="url(#sh)">
+<rect x="40" y="440" width="210" height="40" rx="8" fill="#0043FE"/><rect x="40" y="440" width="16" height="40" rx="6" fill="#0036CC"/><rect x="66" y="452" width="170" height="5" rx="2.5" fill="#fff" opacity=".4"/><rect x="66" y="463" width="120" height="5" rx="2.5" fill="#fff" opacity=".3"/>
+<rect x="62" y="402" width="180" height="38" rx="8" fill="#102A56"/><rect x="62" y="402" width="16" height="38" rx="6" fill="#0B1B3D"/><rect x="88" y="414" width="140" height="5" rx="2.5" fill="#fff" opacity=".35"/>
+<rect x="50" y="366" width="190" height="36" rx="8" fill="#CFE0FF"/><rect x="50" y="366" width="16" height="36" rx="6" fill="#9DBCF5"/><rect x="76" y="377" width="150" height="5" rx="2.5" fill="#fff"/>
+</g>
+<path d="M100 330v36q45 22 90 0v-36l-45 18z" fill="#0B1B3D"/>
+<polygon points="145,282 252,320 145,358 38,320" fill="#102A56"/>
+<polygon points="145,282 252,320 145,334 38,320" fill="#1C3F7A" opacity=".55"/>
+<circle cx="145" cy="320" r="6" fill="#FFB020"/>
+<path d="M145 320L232 328V374" fill="none" stroke="#FFB020" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="226" y="372" width="12" height="22" rx="5" fill="#FFB020"/>
+<!-- بطاقات عائمة -->
+<g filter="url(#sh)">
+<rect x="500" y="36" width="170" height="64" rx="18" fill="#fff"/>
+<polygon points="540,56 545,68 558,68 548,76 552,89 540,81 528,89 532,76 522,68 535,68" fill="#FFB020"/>
+<text x="576" y="76" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" fill="#102A56">4.9</text>
+<rect x="40" y="130" width="190" height="64" rx="18" fill="#fff"/>
+<circle cx="76" cy="162" r="18" fill="#E6F0FF"/><path d="M70 153v18l15-9z" fill="#0043FE"/>
+<rect x="104" y="150" width="96" height="9" rx="4.5" fill="#102A56"/><rect x="104" y="168" width="64" height="8" rx="4" fill="#B7C5E2"/>
+<circle cx="610" cy="410" r="40" fill="#fff"/>
+</g>
+<circle cx="610" cy="410" r="28" fill="url(#brand)"/><path d="M597 410l9 9 17-18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
